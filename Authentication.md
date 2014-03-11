@@ -4,6 +4,8 @@ In order to **synchronize** with the server, the SafeText mobile app user must l
 ***
 SafeText is a secure application and it is important to authenticate all API calls with a unique token obtained from the server by providing a user's account username and password. This authentication step effectively logs the mobile app user into SafeText.
 
+> _If this is the first time a particular device has authenticated, the device will be sent all on-server records in the subsequent sync._
+
 ### Mobile Device Requirements: Database
 ***
 1. The mobile device needs to generate and store a unique device signature. Previously this was a UDID in iOS, but this has been deprecated by Apple. One strategy is to use CFUUIDCreate to generate the signature, and then store this value in NSUserDefaults. This signature should NOT change for the device. This enables the user to uninstall the app, then reinstall it at a later time, and have the device still be recognized.
@@ -27,7 +29,7 @@ Request Body Example:
 {
    "username":"testuser2014",  
    "password":"testpass",  
-   "device_signature":"13"
+   "device_signature":"8B2500B8-7FA8-F53E-8UCF-C8KAE74FB48U"
 }
 ```
 
