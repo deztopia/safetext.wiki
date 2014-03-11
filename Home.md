@@ -1,5 +1,5 @@
 Welcome to the SafeText wiki!
 
-### For Mobile App Developers: Interacting with the Web Client
+### For Mobile App Developers: Interacting with the SafeTouch web service
 ***
-Synchronization of contact data between devices and the web client needs to follow a standard protocol, outlined here. The web client includes a secure REST API which all devices must use to [authenticate](wiki/Authentication) and [synchronize](wiki/Sync-Protocol) with.
+Exchange of messages and contacts between SafeText mobile devices and the web service needs to follow a standard protocol, outlined here. The web service includes a secure REST API which all devices must use to [authenticate](wiki/Authentication) and [synchronize](wiki/Sync-Protocol) with.
