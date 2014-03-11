@@ -13,13 +13,15 @@ Request Body Example:
 ```json
 {
    "username":"testuser2014",  
-   "password":"testpass"
+   "password":"testpass",  
+   "device":"13"
 }
 ```
 
 Data fields:  
 * **username**: Username provided by app user
 * **password**: Password provided by app user
+* **device**: SafeText device ID obtained via device registration
 
 ### Authentication: REST Response
 ***
@@ -29,7 +31,6 @@ The REST server will return a JSON response using the [JSend Protocol](http://la
    "status":"success",  
    "data":  
      {  
-       "username":"testuser2014", 
        "token":"1234abcdefg1234abcdefg"  
      }  
 }
