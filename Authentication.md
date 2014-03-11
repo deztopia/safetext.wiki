@@ -36,7 +36,7 @@ Request Body Example:
 Data fields:  
 * **username**: Username provided by app user
 * **password**: Password provided by app user
-* **device_signature**: Unique device signature generated and stored on the device.
+* **device_signature**: Unique device signature generated and stored on the device
 
 ### Authentication: REST Response
 ***
