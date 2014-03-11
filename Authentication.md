@@ -1,4 +1,4 @@
-In order to **synchronize** with the server, the SafeText mobile app user must log in with a account username and password. The mobile app must **authenticate** with the secure REST API and obtain an authentication token to use in all subsequent API calls.
+In order to **synchronize** with the server, the SafeText mobile app user must log in with an account username and password. The mobile app must **authenticate** with the secure REST API and obtain an authentication token to use in all subsequent API calls. This step also registers the mobile device if it is being used for the first time.
 
 ### Overview
 ***
