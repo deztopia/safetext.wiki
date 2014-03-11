@@ -29,7 +29,8 @@ Request Body Example:
 {
    "username":"testuser2014",  
    "password":"testpass",  
-   "device_signature":"8B2500B8-7FA8-F53E-8UCF-C8KAE74FB48U"
+   "device_signature":"8B2500B8-7FA8-F53E-8UCF-C8KAE74FB48U",
+   "device_description":"iPhone 5"
 }
 ```
 
