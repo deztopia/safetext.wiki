@@ -10,7 +10,7 @@ SafeText is a secure application and it is important to authenticate all API cal
 ***
 1. The mobile device needs to generate and store a unique device signature. Previously this was a UDID in iOS, but this has been deprecated by Apple. One strategy is to use CFUUIDCreate to generate the signature, and then store this value in NSUserDefaults. This signature should NOT change for the device. This enables the user to uninstall the app, then reinstall it at a later time, and have the device still be recognized.
 
-### Registration: Steps
+### Authentication: Steps
 ***
 Use case: A user initiates the mobile app, and no stored authorization token exists. This indicates that the user has not yet logged in or has logged out.
 
