@@ -12,7 +12,7 @@ SafeText is a secure application and it is important to authenticate all API cal
 
 ### Authentication: Steps
 ***
-Use case: A user initiates the mobile app, and no stored authorization token exists. This indicates that the user has not yet logged in or has logged out.
+Use case: A user initiates the mobile app, and no stored authorization token exists. This indicates that the user has not yet logged, has logged out, or that the previous token has expired.
 
 1. Request user's username and password via input form.
 2. Check if a unique signature for the device exists. If not, generate one (i.e. using CFUUIDCreate in iOS), and store. _NOTE: This must be unique for each device_
