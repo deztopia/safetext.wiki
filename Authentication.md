@@ -4,6 +4,15 @@ In order to **synchronize** with the server, the SafeText mobile app user must l
 ***
 SafeText is a secure application and it is important to authenticate all API calls with a unique token obtained from the server by providing a user's account username and password. This authentication step effectively logs the mobile app user into SafeText.
 
+### Registration: Steps
+***
+Use case: A user initiates the mobile app, and no stored authorization token exists. This indicates that the user has not yet logged in or has logged out.
+
+1. Request user's username and password via input form.
+2. Check if a unique signature for the device exists. If not, generate one (i.e. using CFUUIDCreate in iOS), and store. _NOTE: This must be unique for each device_
+3. Submit REST request to the REST URL (see below)
+4. Parse JSON response to obtain the auth token. Store auth token for use with all subsequent API calls.
+
 ### Authentication: REST Request
 ***
 Authentication requests should be submitted as a JSON POST request to the following secure REST URL:  
@@ -14,14 +23,14 @@ Request Body Example:
 {
    "username":"testuser2014",  
    "password":"testpass",  
-   "device":"13"
+   "device_signature":"13"
 }
 ```
 
 Data fields:  
 * **username**: Username provided by app user
 * **password**: Password provided by app user
-* **device**: SafeText device ID obtained via device registration
+* ** device_signature**: Unique device signature generated and stored on the device.
 
 ### Authentication: REST Response
 ***
