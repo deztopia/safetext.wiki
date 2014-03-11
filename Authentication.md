@@ -63,3 +63,18 @@ If there was an error, an error message will be returned. Example:
      }  
 }
 ```
+
+### Authentication: LOGOUT
+***
+When a user opts to logout, the server will expire the auth token and the mobile app should remove the auth token from the device completely. The user will be required to login again (authenticate again) for the mobile app to make subsequent API calls.
+Logout requests should be submitted as a JSON POST request to the following secure REST URL, passing the auth token to expire:  
+https://safe-text.us/api/expireauth/
+
+Request Body Example:  
+```json
+{
+   "token":"1234abcdefg1234abcdefg"
+}
+```
+
+After logging out, the auth token cannot be used again.
