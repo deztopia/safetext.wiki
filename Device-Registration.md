@@ -20,7 +20,7 @@ Use case: A user logs into the mobile app, and no stored device ID exists. This 
 
 ### Registration: REST Request
 ***
-Registration requests should be submitted as a JSON POST request to the following REST URL: http://safe-text.us/api/register/
+Registration requests should be submitted as a JSON POST request to the following secure REST URL: https://safe-text.us/api/register/
 
 Request Body Example:  
 ```json
