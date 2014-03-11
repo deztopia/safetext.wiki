@@ -11,7 +11,7 @@ In order to synchronize with the web client, a device must first register itself
 
 ### Registration: Steps
 ***
-Use case: A user logs into the mobile app, and no stored device ID exists. This indicates that the device needs to be registered. To do so:
+Use case: A user initiates the mobile app, and no stored device ID exists. This indicates that the device needs to be registered. To do so:
 
 1. Obtain the logged-in app user's **user_id**
 2. Check if a unique signature for the device exists. If not, generate one (i.e. using CFUUIDCreate in iOS), and store.
