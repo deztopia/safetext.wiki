@@ -6,7 +6,8 @@ SafeText is a secure application and it is important to authenticate all API cal
 
 ### Authentication: REST Request
 ***
-Authentication requests should be submitted as a JSON POST request to the following secure REST URL: https://safe-text.us/api/authenticate/
+Authentication requests should be submitted as a JSON POST request to the following secure REST URL:  
+https://safe-text.us/api/authenticate/
 
 Request Body Example:  
 ```json
