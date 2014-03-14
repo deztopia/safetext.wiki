@@ -5,7 +5,7 @@
 Table name: _contacts_  
 A user added as a contact in another user's contact list. Accepted data fields:
 
-* **key:** Contact key for this user (user ID). Remember that every contact is another user.
+* **key:** User ID of this contact. Remember that every contact is another user.
 * **name:** Name of the contact. This can be changed so that each user can optionally create aliases
 * **is_whitelist:** Is this contact added to the user's whitelist? Accepted values: 0, 1
 * **is_blocked:** Is this contact blocked from sending messages to this user? Accepted values: 0, 1
