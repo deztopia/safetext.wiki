@@ -8,21 +8,19 @@ When new users are added to a contact list on the web client or messages are sen
 
 Synchronization is a two-way protocol that is always initiated by the mobile app.
 
-Synchronization begins with the mobile app sending a synch request to the web client REST server. All records* which have been added, edited, or marked for deletion **since the last synch** should be passed in this request. The server then returns a JSON response containing any records which have been added, edited, or deleted on the web client.
+Synchronization begins with the mobile app sending a sync request to the web client REST server. All records* which have been added, edited, or marked for deletion **since the last sync** should be passed in this request. The server then returns a JSON response containing any records which have been added, edited, or deleted on the web client.
 
 > _* A **record** refers to a row in a table. For example, a contact record is a row in the contacts table. [View a list of supported record types](Record-Types)_
 
-It is recommended that the mobile app flag records requiring synchronization by using three database fields, described below.
-
 ### Mobile Device Requirements: Database
 ***
-Each database table ([view tables currently supported](Record-Types)) on the mobile device that needs to be synchronized on the web client should include three columns:
+Each record ([view record types currently supported](Record-Types)) on the mobile device that needs to be synchronized should include three fields:
 
 1. key (int)
 2. is_updated (bool)
 3. is_deleted (bool)
 
-**key**: default 0. Each record (row) to be synchronized will be given a Key by the web client API. If no Key exists (i.e. its value is 0), this indicated that the record needs to be created on the web client.  
+**key**: default 0. Each record to be synchronized will be given a Key by the web client API. If no Key exists (i.e. its value is 0), this indicated that the record needs to be created on the web client.  
 **is_updated**: default 0. When a record is edited, the mobile app should set its **is_updated** column to 1. This indicates that the record needs to be updated at the web client.  
 **is_deleted**: default 0. When a record is deleted, the mobile app should set its **is_deleted** column to 1 _rather_ than physically removing the row. This indicates that the record needs to be deleted at the web client. During a synch operation (see below), once the web client server's JSON response has confirmed the delete, then the mobile app can physically delete the row.
 
@@ -61,12 +59,12 @@ x-safetext-token: 1234asdf1234asdf
   "data":[{
       "table":"contacts",
       "values":{
-        "key”:”7”,
-        “name”:”Jane Doe”,
-        “is_whitelist”:”1”,
-        “is_blocked”:”0”,
-        “is_updated”:”1”,
-        "is_deleted”:”0”
+        "key":"7",
+        "name":"Jane Doe",
+        "is_whitelist":"1",
+        "is_blocked":"0",
+        "is_updated":"1",
+        "is_deleted":"0"
       }
    }]
 }
@@ -85,12 +83,12 @@ The JSON data passed to the REST server in the request's **data** field is an ar
     {  
      "table":"contacts",  
      "values":  
-       {"key”:”12”,”name”:”John Testy”,”is”_whitelist:”1”,”is_blocked”:”0”,”is_updated":"1","is_deleted":"0"}  
+       {"key":"12","name":"John Testy","is"_whitelist:"1","is_blocked":"0","is_updated":"1","is_deleted":"0"}  
     },  
     {  
      "table":"contacts",  
      "values":  
-       {"key”:”18”,”name”:”Bob Barker”,”is”_whitelist:”0”,”is_blocked”:”0”,”is_updated”:”0”,”is_deleted”:”1”}  
+       {"key":"18","name":"Bob Barker","is"_whitelist:"0","is_blocked":"0","is_updated":"0","is_deleted":"1"}  
     }  
   ]  
 }
@@ -125,10 +123,10 @@ When the REST server receives a synch request, it processes the request and retu
          {  
            "table":"contacts",  
            "values": {  
-              "key”:”25",
-              “name”:”Tommy Tester”,  
-              “is_whitelist”:”0”,  
-              “is_blocked”:”0”,  
+              "key":"25",
+              "name":"Tommy Tester",  
+              "is_whitelist":"0",  
+              "is_blocked”:"0",  
               "is_updated”:”0”,  
               "is_deleted":"0"  
            }  
