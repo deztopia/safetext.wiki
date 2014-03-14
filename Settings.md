@@ -6,7 +6,7 @@ User settings get/put.
 
 ### Get Settings: REST Request
 ***
-Messages can be obtained by submitted a GET request to the following secure REST URL:  
+Messages can be obtained by submitting a GET request to the following secure REST URL:  
 https://safe-text.us/api/settings/. The current auth token should be sent as a custom header. Example:
 
 GET: https://safe-text.us/api/settings/   
