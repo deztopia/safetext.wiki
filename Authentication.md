@@ -22,21 +22,23 @@ Use case: A user initiates the mobile app, and no stored authorization token exi
 ### Authentication: REST Request
 ***
 Authentication requests should be submitted as a JSON POST request to the following secure REST URL:  
-https://safe-text.us/api/auth/. Example:
+https://safe-text.us/api/auth/. User-obtained username and password should be sent as custom headers. Example:
 
 POST: https://safe-text.us/api/auth/   
+x-safetext-username: testuser2014  
+x-safetext-password: testpass
 ```json
-{
-   "username":"testuser2014",  
-   "password":"testpass",  
+{ 
    "device_signature":"8B2500B8-7FA8-F53E-8UCF-C8KAE74FB48U",
    "device_description":"iPhone 5"
 }
 ```
 
-Data fields:  
+Custom header fields:  
 * **username**: Username provided by app user
 * **password**: Password provided by app user
+
+Data fields:  
 * **device_signature**: Unique device signature generated and stored on the device
 * **device_description**: (Optional) a description of the device (i.e. iPhone 4S or iPad 2). This will be reflected on the web client settings for easy identification in the case of using multiple devices
 
