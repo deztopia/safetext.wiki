@@ -1,0 +1,105 @@
+User settings are stored on the server and can be get/put by the mobile app using the Settings web service, outlined here.
+
+### Overview
+***
+User settings get/put.
+
+### Get Settings: REST Request
+***
+Messages can be obtained by submitted a JSON GET request to the following secure REST URL:  
+https://safe-text.us/api/settings/. The current auth token should be sent as a custom header. Example:
+
+GET: https://safe-text.us/api/settings/   
+x-safetext-token: 1234abcdefg1234abcdefg  
+
+Custom header fields:  
+* **x-safetext-token**: Current auth token
+
+### Get Settings: REST Response
+***
+The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request and the user's settings. Example:  
+```json
+{
+   "status":"success",  
+   "data":  
+     {  
+       "id":"87",
+       "username":"testuser",
+       "firstname":"Test",
+       "lastname":"User",
+       "email":"test@testie.com",
+       "date_added:"2004-06-12",
+       "date_last_pass_update":"2012-05-12",
+       "language":"en",
+       "notifications_on":"1",
+       "whitelist_only":"0",
+       "enable_panic":"1"
+     }  
+}
+```
+
+If there was an error, an error message will be returned. Example:  
+```json
+{
+   "status":"fail",  
+   "data":  
+     {  
+       "message":"Token is not valid. Re-authentication required" 
+     }  
+}
+```
+
+### Post Settings: REST Request
+***
+Messages can be updated by submitted a JSON POST request to the following secure REST URL:  
+https://safe-text.us/api/settings/. The current auth token should be sent as a custom header. Example:
+
+POST: https://safe-text.us/api/settings/   
+x-safetext-token: 1234abcdefg1234abcdefg  
+```json
+{ 
+   "username":"testuser",
+   "password":"somepass",
+   "firstname":"Test",
+   "lastname":"User",
+   "email":"test@testie.com",
+   "language":"en",
+   "notifications_on":"1",
+   "whitelist_only":"0",
+   "enable_panic":"1"
+}
+```
+
+Custom header fields:  
+* **x-safetext-token**: Current auth token
+
+Data fields (one or more may be submitted to update):  
+* **username**: Account username. Server may place restrictions on changing the username (i.e. not allow unless admin override)
+* **password**: New password
+* **firstname**: User's first name, as will be displayed when doing a directory search
+* **lastname**: User's last name, as will be displayed when doing a directory search
+* **email**: User's email address
+* **language**: Language code to set default language. i.e. "en", "es". Currently only "en" is supported.
+* **notifications_on**: Enable activity notifications? Supported values: 0,1
+* **whitelist_only**: Only allow whitelisted contacts to view and message? Supported values: 0,1
+* **enable_panic**: Enable panic button on app login screen? Supported values: 0,1
+
+### Send Messages: REST Response
+***
+The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request. Example:  
+```json
+{
+   "status":"success" 
+}
+```
+
+If there was an error, an error message will be returned. Example:  
+```json
+{
+   "status":"fail",  
+   "data":  
+     {  
+       "message":"Username is already taken" 
+     }  
+}
+```
