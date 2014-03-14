@@ -84,7 +84,7 @@ Data fields (one or more may be submitted to update):
 * **whitelist_only**: Only allow whitelisted contacts to view and message? Supported values: 0,1
 * **enable_panic**: Enable panic button on app login screen? Supported values: 0,1
 
-### Send Messages: REST Response
+### Put Settings: REST Response
 ***
 The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request. Example:  
 ```json
