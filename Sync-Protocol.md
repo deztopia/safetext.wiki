@@ -139,7 +139,7 @@ When the REST server receives a sync request, it processes the request and retur
            "values": {  
               "key":"1032",
               "sender":"25",
-              "recipients":{"87"},
+              "recipients":["87"],
               "content":"Are you there yet?",  
               "is_read":"0",
               "is_important":"0",
