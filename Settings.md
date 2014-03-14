@@ -51,7 +51,7 @@ If there was an error, an error message will be returned. Example:
 
 ### Post Settings: REST Request
 ***
-Messages can be updated by submitted a JSON POST request to the following secure REST URL:  
+Settings can be updated by submitted a JSON POST request to the following secure REST URL:  
 https://safe-text.us/api/settings/. The current auth token should be sent as a custom header. Example:
 
 POST: https://safe-text.us/api/settings/   
