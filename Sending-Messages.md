@@ -1,8 +1,8 @@
-New messages are sent from a device using the Send Message web service, documented here. Messages are received and updated using the Sync web service.
+New messages are sent from a device using the **Send Messages** web service, documented here. Messages are received and updated using the [sync](Sync-Protocol) web service.
 
 ### Overview
 ***
-Messages are sent from one user to another using the **Send Messages** web service. They will be received by the recipient during the recipient user's next device sync.
+Messages are sent from one user to another using the **Send Messages** web service. They will be received by the recipient during the recipient user's next device [sync](Sync-Protocol).
 
 ### Send Messages: REST Request
 ***
