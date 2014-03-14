@@ -1,4 +1,4 @@
-New messages are sent from a device using the **Send Messages** web service, documented here. Messages are received and updated using the [sync](Sync-Protocol) web service.
+New messages are sent from a device using the **Send Messages** web service, documented here. Messages are received and updated using the [Sync](Sync-Protocol) web service.
 
 ### Overview
 ***
