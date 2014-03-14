@@ -1,4 +1,4 @@
-Exchange of messages and contacts between SafeText mobile devices and the web service needs to follow a standard protocol, outlined here. The web service includes a secure REST API which all devices must use to [authenticate](wiki/Authentication) and **synchronize** with.
+Exchange of messages and contacts between SafeText mobile devices and the web service needs to follow a standard protocol, outlined here. The web service includes a secure REST API which all devices must use to [authenticate](Authentication) and **synchronize** with.
 
 ### Overview
 ***
