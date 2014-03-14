@@ -27,7 +27,7 @@ Custom header fields:
 Data fields:  
 * **recipients**: Array of user IDs (contact Keys) of recipient contacts. Currently, only one recipient is supported.
 * **content**: Message text
-* **is_important**: Is this message important? Supported values: 0,1
+* **is_important**: Is this message flagged as important? Supported values: 0,1
 * **is_draft**: Is this a draft? Supported values: 0,1
 * **lifetime**: Number of hours until this message will expire. Default is 24, unless user has specified smaller. Cannot be more than 24.
 
