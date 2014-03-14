@@ -166,7 +166,7 @@ Lastly, the server has provided a _new message record_ whose recipient is the cu
 So the general idea in handling the response is for the mobile app to simply iterate through each object in the **data** array, and save whichever column values it provides to the device. If **is_deleted**=1, then physically delete that record from the device.
 
 **The _token_ Field**  
-Note that the server’s response in this example includes the auth token that was set in the header of the request in the **token** field. _This token may change or be cleared!_ The app needs to check this token and if it has changed, save the updated token for subsequent calls. Furthermore, there may be a circumstance where the token is returned as an empty value. This should clear the device token, effectively logging the user out.
+Note that the server’s response in this example includes the auth token that was set in the header of the request in the **token** field. _This token may change or be cleared!_ The app needs to check this token and if it has changed, save the updated token for subsequent calls, discarding the previously used token. Furthermore, there may be a circumstance where the token is returned as an empty value. This should clear the device token, effectively logging the user out.
 
 ### Sync: Re-obtaining the Last Response (Optional)
 ***
