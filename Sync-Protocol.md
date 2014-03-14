@@ -29,7 +29,7 @@ More details on how these columns are used will be described below. Below is a s
 > _Note that this is just an example. Design of the contacts table and the tables of other records is up to the mobile app developer._
 
 | **key** | **name** | **is_whitelist** | **is_blocked** | **is_updated** | **is_deleted** |  
-| 4 | Joe Testes | 0 | 0 |0 | 0 |  
+| 4 | Joe Testes | 0 | 0 | 0 | 0 |  
 | 7 | Jane Doe | 0 | 0 | 0 | 1 |
 
 In this example, the mobile app has flagged Jane Doe to be deleted as a contact, so during the next sync the mobile app should pass it in the sync request. The web service will then remove Jane as a contact for this user.
@@ -38,7 +38,7 @@ In this example, the mobile app has flagged Jane Doe to be deleted as a contact,
 ***
 Use case: A sync has been initiated on the mobile app. The high-level steps the mobile app should take are outlined here:
 
-1. Obtain all the records which need to be synched (is_updated=1, is_deleted=1). Some of these records, such as contacts, may be in an on-device database. Messages should be in memory only.
+1. Obtain all the records which need to be sync'd (is_updated=1, is_deleted=1). Some of these records, such as contacts, may be in an on-device database. Messages should be in memory only.
 2. Convert these records to JSON entries (see syntax protocols below) [List of record types](Record-Types)
 3. Submit as a REST **request** to the REST URL (see below)
 4. Obtain the server's JSON **response** and parse each entry as a record update. Update each returned record’s details on the device. _Note: this will automatically clear **is-updated** flags for confirmed updates at the server_
