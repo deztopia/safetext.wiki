@@ -97,7 +97,7 @@ x-safetext-token: 1234asdf1234asdf
 }
 ```
 
-In the above example, two **contact** records are being sent. The first is an update, setting the value of is_whitelist to 1 (note that **is_updated**=1). The second is a request to remove the contact from this user’s contact list (note that **is_deleted**=1).
+In the above example, two **contact** records are being sent. The first is an update, adding the contact to the user's whitelist (note that **is_updated**=1). The second is a request to remove the contact from this user’s contact list (note that **is_deleted**=1).
 
 ### Sync: REST Response
 ***
