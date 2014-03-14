@@ -28,6 +28,7 @@ The REST server will return a JSON response using the [JSend Protocol](http://la
        "firstname":"Test",
        "lastname":"User",
        "email":"test@testie.com",
+       "phone":"444-123-1234",
        "date_added":"2004-06-12",
        "date_last_pass_update":"2012-05-12",
        "language":"en",
@@ -63,6 +64,7 @@ x-safetext-token: 1234abcdefg1234abcdefg
    "firstname":"Test",
    "lastname":"User",
    "email":"test@testie.com",
+   "phone":"444-123-1234",
    "language":"en",
    "notifications_on":"1",
    "whitelist_only":"0",
@@ -78,7 +80,8 @@ Data fields (one or more may be submitted to update):
 * **password**: New password
 * **firstname**: User's first name, as will be displayed when doing a directory search
 * **lastname**: User's last name, as will be displayed when doing a directory search
-* **email**: User's email address
+* **email**: User's email address (optional)
+* **phone**: User's phone number (optional)
 * **language**: Language code to set default language. i.e. "en", "es". Currently only "en" is supported.
 * **notifications_on**: Enable activity notifications? Supported values: 0,1
 * **whitelist_only**: Only allow whitelisted contacts to view and message? Supported values: 0,1
