@@ -127,7 +127,7 @@ When the REST server receives a sync request, it processes the request and retur
               "name":"Tommy Tester",  
               "is_whitelist":"0",  
               "is_blocked”:"0",  
-              "is_updated”:”0”,  
+              "is_updated”:"0",  
               "is_deleted":"0"  
            }  
          }  
