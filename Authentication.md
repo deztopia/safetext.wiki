@@ -22,9 +22,9 @@ Use case: A user initiates the mobile app, and no stored authorization token exi
 ### Authentication: REST Request
 ***
 Authentication requests should be submitted as a JSON POST request to the following secure REST URL:  
-https://safe-text.us/api/auth/
+https://safe-text.us/api/auth/. Example:
 
-Request Body Example:  
+POST: https://safe-text.us/api/auth/   
 ```json
 {
    "username":"testuser2014",  
