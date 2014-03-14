@@ -3,3 +3,9 @@ Welcome to the SafeText wiki!
 ### For Mobile App Developers: Interacting with the SafeTouch web service
 ***
 Exchange of messages and contacts between SafeText mobile devices and the web service needs to follow a standard protocol, outlined here. The web service includes a secure REST API which all devices must use to [authenticate](wiki/Authentication) and [synchronize](wiki/Sync-Protocol) with.
+
+**Sending Messages**  
+Messages are sent from one user to another using the [synchronize](wiki/Send-Messages) web service. They will be received by the recipient during the recipient user's next device sync.
+
+**Sync Record Types**  
+Record types supported currently by the sync protocol are listed [here](wiki/Record-Types).
