@@ -10,7 +10,7 @@ Synchronization is a two-way protocol that is always initiated by the mobile app
 
 Synchronization begins with the mobile app sending a sync request to the web client REST server. All records* which have been added, edited, or marked for deletion **since the last sync** should be passed in this request. The server then returns a JSON response containing any records which have been added, edited, or deleted on the web client.
 
-> _* A **record** refers to a row in a table. For example, a contact record is a row in the contacts table. [View a list of supported record types](Record-Types)_
+> _* A **record** can refer to a row in a table or an entry in memory. For example, a contact record is a row in the contacts table. A message record is a message in the device memory. [View a list of supported record types](Record-Types)_
 
 ### Mobile Device Requirements: Database
 ***
