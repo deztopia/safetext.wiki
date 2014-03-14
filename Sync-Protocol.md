@@ -141,6 +141,7 @@ When the REST server receives a sync request, it processes the request and retur
               "is_read":"0",
               "is_important":"0",
               "is_draft":"0",
+              "sent_date":"2013-06-12 12:00:00",
               "read_date":"",
               "expire_date":"2013-06-13 12:00:00",
               "is_updated":"0",  
@@ -153,8 +154,8 @@ When the REST server receives a sync request, it processes the request and retur
 
 In this example, the server has confirmed the first record we passed (key 12) was successfully _updated_, by resetting **is_updated** to 0 for that record.  
 It has confirmed that the second record (key 18) has been _deleted_ as we requested, by echoing **is_deleted**=1 (this record and all messages can now be physically removed from the mobile device).  
-Next, the server has provided a new contact record with a key of 25. This contact was added using the web client. The mobile app should add this as a new contact record to the user’s account on the mobile device.  
-Lastly, the server has provided a new message record whose recipient is the current user. The device should add this message to the user's inbox. When the message is read, it should be sync'd to the server with **is_read**=1 and **read_date** set to the date and time the message was read.
+Next, the server has provided a _new contact record_ with a key of 25. This contact was added using the web client. The mobile app should add this as a new contact record to the user’s account on the mobile device.  
+Lastly, the server has provided a _new message record_ whose recipient is the current user. The device should add this message to the user's inbox. When the message is read, it should be sync'd to the server with **is_read**=1, **is_updated**=1, and **read_date** set to the date and time the message was read.
 
 **Handling the Response**  
 So the general idea in handling the response is for the mobile app to simply iterate through each object in the **data** array, and save whichever column values it provides to the device. If **is_deleted**=1, then physically delete that record from the on-device database.
