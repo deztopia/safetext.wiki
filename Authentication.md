@@ -35,8 +35,8 @@ x-safetext-password: testpass
 ```
 
 Custom header fields:  
-* **username**: Username provided by app user
-* **password**: Password provided by app user
+* **x-safetext-username**: Username provided by app user
+* **x-safetext-password**: Password provided by app user
 
 Data fields:  
 * **device_signature**: Unique device signature generated and stored on the device
