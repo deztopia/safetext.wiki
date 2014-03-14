@@ -9,8 +9,8 @@ A user added as a contact in another user's contact list. Accepted data fields:
 * **name:** Name of the contact. This can be changed so that users can optionally create aliases for their contacts
 * **is_whitelist:** Is this contact added to the user's whitelist? Accepted values: 0, 1
 * **is_blocked:** Is this contact blocked from sending messages to this user? Accepted values: 0, 1
-* **is_updated:** Has this record been updated, requiring a server synch? Accepted values: 0, 1
-* **is_deleted:** Has this record been flagged for deletion? Accepted values: 0, 1
+* **is_updated:** Has this record been updated, requiring a server sync? Accepted values: 0, 1
+* **is_deleted:** Has this record been flagged to be removed from this user's contact list? Accepted values: 0, 1
 
 ### Messages
 ***
@@ -27,5 +27,7 @@ Describes a message sent from one user to another. Accepted data fields:
 * **sent_date:** Date and time this message was sent, formatted YYYY-MM-DD HH:MM:SS
 * **read_date:** Date and time of this message was read, formatted YYYY-MM-DD HH:MM:SS
 * **expire_date:** Date and time this message will expire on the server, formatted YYYY-MM-DD HH:MM:SS. Messages past this date should be deleted on the device. There is no need to send the delete update to the server in a sync, since the server will already have deleted the message.
+* **is_updated:** Has this record been updated, requiring a server sync? Accepted values: 0, 1
+* **is_deleted:** Has this record been flagged for deletion by the recipient or sender? Accepted values: 0, 1
 
 > _Note: messages are sent using the [send message](Sending-Messages) web service. They are updated and received using the [sync](Sync-Protocol) web service._
