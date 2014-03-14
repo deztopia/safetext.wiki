@@ -42,13 +42,14 @@ Data fields:
 
 ### Authentication: REST Response
 ***
-The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request and the newly generated auth token. Example:  
+The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request and the newly generated auth token as well as the user's contact ID. Example:  
 ```json
 {
    "status":"success",  
    "data":  
      {  
-       "token":"1234abcdefg1234abcdefg"  
+       "token":"1234abcdefg1234abcdefg",
+       "user":"87"
      }  
 }
 ```
