@@ -28,7 +28,7 @@ The REST server will return a JSON response using the [JSend Protocol](http://la
        "firstname":"Test",
        "lastname":"User",
        "email":"test@testie.com",
-       "date_added:"2004-06-12",
+       "date_added":"2004-06-12",
        "date_last_pass_update":"2012-05-12",
        "language":"en",
        "notifications_on":"1",
