@@ -50,7 +50,7 @@ Likewise, the mobile app may not properly receive the server's response after a 
 ### Sync: REST Request
 ***
 **URL**  
-Sync requests must be submitted to the following REST URL: https://safe-text.us/api/sync/. The token from a prior [authentication](Authentication) should be included as a custom header, *x-safetext-token*
+Sync requests must be submitted to the following REST URL: https://safe-text.us/api/sync/. The token from a prior [authentication](Authentication) should be included as a custom header, _x-safetext-token_:
 
 POST https://safe-text.us/api/sync/  
 x-safetext-token: 1234asdf1234asdf  
@@ -76,7 +76,10 @@ Required data fields:
 **JSON format of the _data_ field**  
 In step 2 of the sync (see the Steps section above), the mobile app must convert all records that need to be synchronized into JSON. Any number of records, or no records, can be sent in the sync request. If no records are to be sent, the data field of the request can be left empty or null.
 
-The JSON data passed to the REST server in the request's **data** field is an array of objects. Each object in the array represents a record update. Example:  
+The JSON data passed to the REST server in the request's **data** field is an array of objects. Each object in the array represents a record update. Example:
+
+POST https://safe-text.us/api/sync/  
+x-safetext-token: 1234asdf1234asdf  
 ```json
 {
   "data":[
