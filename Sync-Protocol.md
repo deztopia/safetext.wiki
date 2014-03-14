@@ -34,7 +34,7 @@ More details on how these columns are used will be described below. Below is a s
 
 In this example, the mobile app has flagged Jane Doe to be deleted as a contact, so during the next sync the mobile app should pass it in the sync request. The web service will then remove Jane as a contact for this user.
 
-### Synch: Steps
+### Sync: Steps
 ***
 Use case: A sync has been initiated on the mobile app. The high-level steps the mobile app should take are outlined here:
 
@@ -47,7 +47,7 @@ Use case: A sync has been initiated on the mobile app. The high-level steps the 
 > _A Note on Error Handling: error-handling is built into the protocol. Updates that aren't successful at the server will not be included in the server's response, so the **is-updated** and **is-deleted** fields of these unconfirmed records will remain unchanged on the mobile app. This will mean that these records will be re-sent in the next synch.  
 Likewise, the mobile app may not properly receive the server's response after a synch. If this happens, the last response can be re-requested using the REST API as many times as is required to successfully process the response before sending any further sync requests._
 
-### Synch: REST Request
+### Sync: REST Request
 ***
 **URL**  
 Sync requests must be submitted to the following REST URL: https://safe-text.us/api/sync/. The token from a prior [authentication](Authentication) should be included as a custom header, *x-safetext-token*
@@ -96,7 +96,7 @@ The JSON data passed to the REST server in the request's **data** field is an ar
 
 In the above example, two **contact** records are being sent. The first is an update, setting the value of is_whitelist to 1 (note that **is_updated**=1). The second is a request to remove the contact from this user’s contact list (note that **is_deleted**=1).
 
-### Synch: REST Response
+### Sync: REST Response
 ***
 When the REST server receives a sync request, it processes the request and returns a JSON response. A response to the previous example might look like the following:
 
