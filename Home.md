@@ -4,7 +4,7 @@ Welcome to the SafeText wiki!
 ***
 Exchange of messages and contacts between SafeText mobile devices and the web service needs to follow a standard protocol, outlined here. The web service includes a secure REST API which all devices must use to [authenticate](wiki/Authentication) and [synchronize](wiki/Sync-Protocol) with.
 
-**Settings**
+**Settings**  
 Users register on the Web Client. The mobile app can obtain and change their settings using the [Settings](wiki/Settings) web service.
 
 **Sending Messages**  
