@@ -152,4 +152,4 @@ To re-request the previous sync response from the server (i.e. if the response w
 GET https://safe-text.us/api/lastpull/  
 x-safetext-token: 1234asdf1234asdf
 
-The response sent back will be the same as the response sent during the most recent sync for the specified device.
+The response sent back will be the same as the response sent during the most recent sync for the device specified by the passed auth token.
