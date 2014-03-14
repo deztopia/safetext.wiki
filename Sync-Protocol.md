@@ -103,7 +103,7 @@ When the REST server receives a synch request, it processes the request and retu
 ```json
 {  
    "status":"success",  
-   “token”:”1234asdf1234asdf”,
+   "token":"1234asdf1234asdf",
    "data":  
       [  
          {  
