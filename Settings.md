@@ -49,7 +49,7 @@ If there was an error, an error message will be returned. Example:
 }
 ```
 
-### Post Settings: REST Request
+### SET Settings: REST Request
 ***
 Settings can be updated by submitted a JSON POST request to the following secure REST URL:  
 https://safe-text.us/api/settings/. The current auth token should be sent as a custom header. Example:
@@ -84,7 +84,7 @@ Data fields (one or more may be submitted to update):
 * **whitelist_only**: Only allow whitelisted contacts to view and message? Supported values: 0,1
 * **enable_panic**: Enable panic button on app login screen? Supported values: 0,1
 
-### Put Settings: REST Response
+### Set Settings: REST Response
 ***
 The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request. Example:  
 ```json
