@@ -15,7 +15,7 @@ A user added as a contact in another user's contact list. Accepted data fields:
 ### Messages
 ***
 Table name: _messages_  
-Describes a message set from one user to another. Accepted data fields:
+Describes a message sent from one user to another. Accepted data fields:
 
 * **key:** API key for this message (message UID)
 * **sender:** Sender's user ID (contact key)
@@ -26,6 +26,6 @@ Describes a message set from one user to another. Accepted data fields:
 * **is_draft:** Is this message a draft? Accepted values: 0, 1. Drafts should be listed in the user's _Drafts_ folder, are not sent to the recipient, and do not expire.
 * **sent_date:** Date and time this message was sent, formatted YYYY-MM-DD HH:MM:SS
 * **read_date:** Date and time of this message was read, formatted YYYY-MM-DD HH:MM:SS
-* **expire_date:** Date and time of this message will expire on the server, formatted YYYY-MM-DD HH:MM:SS. Messages past this date should be deleted on the device. No need to send the delete update to the server in a sync, since the server will already have deleted the message.
+* **expire_date:** Date and time this message will expire on the server, formatted YYYY-MM-DD HH:MM:SS. Messages past this date should be deleted on the device. There is no need to send the delete update to the server in a sync, since the server will already have deleted the message.
 
 > _Note: messages are sent using the [send message](Sending-Messages) web service. They are updated and received using the [sync](Sync-Protocol) web service._
