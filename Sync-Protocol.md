@@ -22,7 +22,7 @@ Each record ([view record types currently supported](Record-Types)) on the mobil
 
 **key**: default 0. Each record to be synchronized will be given a Key by the web client API. If no Key exists (i.e. its value is 0), this indicated that the record needs to be created on the web client.  
 **is_updated**: default 0. When a record is edited, the mobile app should set its **is_updated** column to 1. This indicates that the record needs to be updated at the web client.  
-**is_deleted**: default 0. When a record is deleted, the mobile app should set its **is_deleted** column to 1 _rather_ than physically removing the row. This indicates that the record needs to be deleted at the web client. During a synch operation (see below), once the web client server's JSON response has confirmed the delete, then the mobile app can physically delete the row.
+**is_deleted**: default 0. When a record is deleted, the mobile app should set its **is_deleted** column to 1 _rather_ than physically removing the row. This indicates that the record needs to be deleted at the web client. During a sync operation (see below), once the web client server's JSON response has confirmed the delete, then the mobile app can physically delete the row.
 
 More details on how these columns are used will be described below. Below is a simplified example of the **contacts** table of the mobile app's on-device database:
 
@@ -32,11 +32,11 @@ More details on how these columns are used will be described below. Below is a s
 | 4 | Joe Testes | 0 | 0 |0 | 0 |  
 | 7 | Jane Doe | 0 | 0 | 0 | 1 |
 
-In this example, the mobile app has flagged Jane Doe to be deleted as a contact, so during the next synch the mobile app should pass it in the synch request. The web service will then remove Jane as a contact for this user.
+In this example, the mobile app has flagged Jane Doe to be deleted as a contact, so during the next sync the mobile app should pass it in the sync request. The web service will then remove Jane as a contact for this user.
 
 ### Synch: Steps
 ***
-Use case: A synch has been initiated on the mobile app. The high-level steps the mobile app should take are outlined here:
+Use case: A sync has been initiated on the mobile app. The high-level steps the mobile app should take are outlined here:
 
 1. Obtain all the records which need to be synched (is_updated=1, is_deleted=1). Some of these records, such as contacts, may be in an on-device database. Messages should be in memory only.
 2. Convert these records to JSON entries (see syntax protocols below) [List of record types](Record-Types)
@@ -45,12 +45,12 @@ Use case: A synch has been initiated on the mobile app. The high-level steps the
 5. Lastly, physically delete any records from database or memory for records with **is-deleted** flags set in the response, since this indicates that the deletes are being confirmed at the server
 
 > _A Note on Error Handling: error-handling is built into the protocol. Updates that aren't successful at the server will not be included in the server's response, so the **is-updated** and **is-deleted** fields of these unconfirmed records will remain unchanged on the mobile app. This will mean that these records will be re-sent in the next synch.  
-Likewise, the mobile app may not properly receive the server's response after a synch. If this happens, the last response can be re-requested using the REST API as many times as is required to successfully process the response before sending any further synch requests._
+Likewise, the mobile app may not properly receive the server's response after a synch. If this happens, the last response can be re-requested using the REST API as many times as is required to successfully process the response before sending any further sync requests._
 
 ### Synch: REST Request
 ***
 **URL**  
-Synch requests must be submitted to the following REST URL: https://safe-text.us/api/sync/. The token from a prior [authentication](Authentication) should be included as a custom header, *x-safetext-token*
+Sync requests must be submitted to the following REST URL: https://safe-text.us/api/sync/. The token from a prior [authentication](Authentication) should be included as a custom header, *x-safetext-token*
 
 POST https://safe-text.us/api/sync/  
 x-safetext-token: 1234asdf1234asdf  
@@ -98,7 +98,7 @@ In the above example, two **contact** records are being sent. The first is an up
 
 ### Synch: REST Response
 ***
-When the REST server receives a synch request, it processes the request and returns a JSON response. A response to the previous example might look like the following:
+When the REST server receives a sync request, it processes the request and returns a JSON response. A response to the previous example might look like the following:
 
 ```json
 {  
@@ -145,11 +145,11 @@ So the general idea in handling the response is for the mobile app to simply ite
 **The _token_ Field**  
 Note that the server’s response in this example includes the auth token that was set in the header of the request in the **token** field. _This token may change or be cleared!_ The app needs to check this token and if it has changed, save the updated token for subsequent calls. Furthermore, there may be a circumstance where the token is returned as an empty value. This should clear the device token, effectively logging the user out.
 
-### Synch: Re-obtaining the Last Response (Optional)
+### Sync: Re-obtaining the Last Response (Optional)
 ***
-To re-request the previous synch response from the server (i.e. if the response was not processed properly for some reason, such as connectivity interruption), it can easily be obtained using the following REST URL: https://safe-text.us/api/lastpull/. Example:
+To re-request the previous sync response from the server (i.e. if the response was not processed properly for some reason, such as connectivity interruption), it can easily be obtained using the following REST URL: https://safe-text.us/api/lastpull/. Example:
 
 GET https://safe-text.us/api/lastpull/  
 x-safetext-token: 1234asdf1234asdf
 
-The response sent back will be the same as the response sent during the most recent synch for the specified device.
+The response sent back will be the same as the response sent during the most recent sync for the specified device.
