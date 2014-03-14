@@ -83,12 +83,12 @@ The JSON data passed to the REST server in the request's **data** field is an ar
     {  
      "table":"contacts",  
      "values":  
-       {"key":"12","name":"John Testy","is"_whitelist:"1","is_blocked":"0","is_updated":"1","is_deleted":"0"}  
+       {"key":"12","name":"John Testy","is_whitelist:"1","is_blocked":"0","is_updated":"1","is_deleted":"0"}  
     },  
     {  
      "table":"contacts",  
      "values":  
-       {"key":"18","name":"Bob Barker","is"_whitelist:"0","is_blocked":"0","is_updated":"0","is_deleted":"1"}  
+       {"key":"18","name":"Bob Barker","is_whitelist:"0","is_blocked":"0","is_updated":"0","is_deleted":"1"}  
     }  
   ]  
 }
