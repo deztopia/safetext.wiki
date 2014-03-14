@@ -28,4 +28,4 @@ Describes a message set from one user to another. Accepted data fields:
 * **read_date:** Date and time of this message was read, formatted YYYY-MM-DD HH:MM:SS
 * **expire_date:** Date and time of this message will expire on the server, formatted YYYY-MM-DD HH:MM:SS. Messages past this date should be deleted on the device. No need to send the delete update to the server in a sync, since the server will already have deleted the message.
 
-> _Note: messages are sent using the [send message](Sending-Messages) web service. They are updated and received using the [sync](Sync-Protocol) we service._
+> _Note: messages are sent using the [send message](Sending-Messages) web service. They are updated and received using the [sync](Sync-Protocol) web service._
