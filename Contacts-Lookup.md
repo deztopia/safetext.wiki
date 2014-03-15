@@ -31,7 +31,7 @@ Optional query fields:
 
 ### Get Contacts: REST Response
 ***
-The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request and matching contacts in alphabetical order. Example:  
+The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request and matching contacts alphabetized by first, then last name. Example:  
 ```json
 {
    "status":"success",  
