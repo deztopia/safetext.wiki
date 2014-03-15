@@ -12,3 +12,6 @@ Messages are sent from one user to another using the [Send Message](wiki/Sending
 
 **Sync Record Types**  
 Record types supported currently by the sync protocol are listed [here](wiki/Record-Types).
+
+**Contacts Lookup**  
+Web service allowing the mobile app user to [search for users to add as contacts](wiki/Contacts-Lookup).
