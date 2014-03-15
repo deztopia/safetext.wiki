@@ -7,8 +7,9 @@ The Contacts web service allows the mobile app to query the server and retrieve 
 ### Get Contacts: REST Request
 ***
 Contacts can be obtained by submitting a GET request to the following secure REST URL:  
-https://safe-text.us/api/contacts/. Optional query fields should be passed to search by keyword and to limit the number of returned items. Using no optional fields will result in all SafeText users being returned. The current auth token should be sent as a custom header. Example:
+https://safe-text.us/api/contacts/. Optional query fields should be passed to search by keyword and to limit the number of returned items. Using no optional fields will result in all SafeText users being returned. The current auth token should be sent as a custom header.
 
+_Example:_  
 GET: https://safe-text.us/api/contacts/   
 x-safetext-token: 1234abcdefg1234abcdefg
 
