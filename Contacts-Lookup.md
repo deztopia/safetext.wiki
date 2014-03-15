@@ -27,7 +27,7 @@ Optional query fields:
 * **offset**: In the case of long or paginated lists, the index of the first returned result. Default is 0.
 * **limit**: Total number of results to return, beginning at offset. Default is all matches
 
-> _If the query is a phone number to match, only numbers should be passed (i.e. 4081234567, not 408-123-4567)._
+> _If the keyword is a phone number to match, only numbers should be passed (i.e. 4081234567, not 408-123-4567)._
 
 ### Get Contacts: REST Response
 ***
