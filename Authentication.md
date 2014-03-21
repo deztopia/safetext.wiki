@@ -40,7 +40,7 @@ Custom header fields:
 
 Data fields:  
 * **device_signature**: Unique device signature generated and stored on the device
-* **device_description**: (Optional) a description of the device (i.e. iPhone 4S or iPad 2). This will be reflected on the web client settings for easy identification in the case of using multiple devices
+* **device_description**: A description of the device (i.e. iPhone 4S or iPad 2). This will be reflected on the web client settings for easy identification in the case of using multiple devices
 
 ### Authentication: REST Response
 ***
