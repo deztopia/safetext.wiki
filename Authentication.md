@@ -4,7 +4,7 @@ In order to [synchronize](Sync-Protocol) with the server, the SafeText mobile ap
 ***
 SafeText is a secure application and it is important to authenticate all API calls with a unique token obtained from the server by providing a user's account username and password. This authentication step effectively logs the mobile app user into SafeText.
 
-> _If this is the first time a particular device has authenticated, the device will be sent all on-server records in the subsequent sync. The only other time authentication should be called is if the current token has expired (i.e. the user has logged out). Calling the authentication webservice while a valid token exists will effectively **re-init** the device (its sync queue will be cleared and all on-server records will be sent to the device in the next sync._
+> _If this is the first time a particular device has authenticated, the device will be sent all on-server records in the subsequent sync. The only other time authentication should be called is if the current token has expired (i.e. the user has logged out). Calling the authentication webservice while a valid token exists will effectively **re-init** the device (its sync queue will be cleared and all on-server records will be sent to the device in the next sync)._
 
 ### Mobile Device Requirements: Database
 ***
