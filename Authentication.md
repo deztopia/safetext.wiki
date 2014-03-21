@@ -62,7 +62,7 @@ If there was an error, an error message will be returned. Example:
    "status":"fail",  
    "data":  
      {  
-       "message":"Incorrect password" 
+       "message":"Invalid username or password" 
      }  
 }
 ```
