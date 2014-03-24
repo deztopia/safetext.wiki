@@ -34,7 +34,8 @@ The REST server will return a JSON response using the [JSend Protocol](http://la
        "language":"en",
        "notifications_on":"1",
        "whitelist_only":"0",
-       "enable_panic":"1"
+       "enable_panic":"1",
+       "subscription_level":"1"
      }  
 }
 ```
@@ -68,7 +69,8 @@ x-safetext-token: 1234abcdefg1234abcdefg
    "language":"en",
    "notifications_on":"1",
    "whitelist_only":"0",
-   "enable_panic":"1"
+   "enable_panic":"1",
+   "subscription_level":"1"
 }
 ```
 
@@ -86,6 +88,7 @@ Data fields (one or more may be submitted to update):
 * **notifications_on**: Enable activity notifications? Supported values: 0,1
 * **whitelist_only**: Only allow whitelisted contacts to view and message? Supported values: 0,1
 * **enable_panic**: Enable panic button on app login screen? Supported values: 0,1
+* **subscription_level**: Key of the user's subscription level record
 
 ### Set Settings: REST Response
 ***
