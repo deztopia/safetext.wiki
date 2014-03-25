@@ -1,6 +1,6 @@
 [Synchronization](Sync-Protocol) between web client and mobile devices is currently supported for the following record types. The REST API will accept the listed fields, and the REST response will send the listed fields (fields not listed here will be ignored). Fields are sent using JSON.
 
->_NOTE: **All** fields must be passed when a record is sync'd. In other words, if a Contact is sent to the server, it should include values for all of: key, name, phone, email, is_whitelist, is_blocked, is_updated, AND is_deleted._
+>_**All** fields must be passed when a record is sync'd. In other words, if a Contact is sent to the server, it should include values for all of: key, name, phone, email, is_whitelist, is_blocked, is_updated, AND is_deleted._
 
 ### Contacts
 ***
