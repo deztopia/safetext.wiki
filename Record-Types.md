@@ -21,6 +21,8 @@ A user added as a contact in another user's contact list. Accepted data fields:
 Table name: _messages_  
 Describes a message sent from one user to another. Accepted data fields:
 
+> _Note: messages are sent using the [send message](Sending-Messages) web service. They are updated and received using the [sync](Sync-Protocol) web service._
+
 * **key:** API key for this message (message UID)
 * **sender:** Sender's user ID (contact key)
 * **recipients:** Array of recipient user IDs (contact keys). Currently, only one is supported. i.e.: ["87"]
@@ -34,4 +36,4 @@ Describes a message sent from one user to another. Accepted data fields:
 * **is_updated:** Has this record been updated, requiring a server sync? Accepted values: 0, 1
 * **is_deleted:** Has this record been flagged for deletion by the recipient or sender? Accepted values: 0, 1
 
-> _Note: messages are sent using the [send message](Sending-Messages) web service. They are updated and received using the [sync](Sync-Protocol) web service._
+> _After a message has bee sent, the message **sender** will be allowed to update is_important and is_draft fields only. **Recipients** will only be allowed to update is_read and read_date. (is_updated must also be set to '1' for any update to be processed on either side)_
