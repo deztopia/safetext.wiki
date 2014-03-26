@@ -36,4 +36,4 @@ Describes a message sent from one user to another. Accepted data fields:
 * **is_updated:** Has this record been updated, requiring a server sync? Accepted values: 0, 1
 * **is_deleted:** Has this record been flagged for deletion by the recipient or sender? Accepted values: 0, 1
 
-> _After a message has been sent, the message **sender** will be allowed to update is_important and is_draft fields only. **Recipients** will only be allowed to update is_read and read_date. (is_updated must also be set to '1' for any update to be processed on either side)_
+> _After a message has been sent, the message **sender** will be allowed to update is_important and is_draft fields only. **Recipients** will be allowed to update is_read and read_date only. (is_updated must also be set to '1' for any update to be processed on either side)_
