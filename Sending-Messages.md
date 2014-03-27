@@ -57,3 +57,5 @@ If there was an error, an error message will be returned. Example:
      }  
 }
 ```
+**The _token_ Field**  
+Note that the server’s response in this example includes the auth token that was set in the header of the request in the token field. This token may change or be cleared! The app needs to check this token and if it has changed, save the updated token for subsequent calls, discarding the previously used token. Furthermore, there may be a circumstance where the token is returned as an empty value. This should clear the device token, effectively logging the user out.
