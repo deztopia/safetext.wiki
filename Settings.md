@@ -28,6 +28,7 @@ The REST server will return a JSON response using the [JSend Protocol](http://la
        "username":"testuser",
        "firstname":"Test",
        "lastname":"User",
+       "pass":"1234",
        "email":"test@testie.com",
        "phone":"444-123-1234",
        "date_added":"2004-06-12",
@@ -62,7 +63,7 @@ x-safetext-token: 1234abcdefg1234abcdefg
 ```json
 { 
    "username":"testuser",
-   "password":"somepass",
+   "pass":"1234567",
    "firstname":"Test",
    "lastname":"User",
    "email":"test@testie.com",
@@ -80,7 +81,7 @@ Custom header fields:
 
 Data fields (one or more may be submitted to update):  
 * **username**: Account username. Server may place restrictions on changing the username (i.e. not allow unless admin override)
-* **password**: New password
+* **pass**: New password (you can leave empty to keep old password)
 * **firstname**: User's first name, as will be displayed when doing a directory search
 * **lastname**: User's last name, as will be displayed when doing a directory search
 * **email**: User's email address (optional)
