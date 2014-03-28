@@ -10,11 +10,8 @@ Contacts can be obtained by submitting a GET request to the following secure RES
 https://safe-text.us/api/contacts/. The search criteria should be passed as a query field. The current auth token should be sent as a custom header.
 
 _Example:_  
-GET: https://safe-text.us/api/contacts/   
-x-safetext-token: 1234abcdefg1234abcdefg
-
-_Examples using optional fields:_  
 GET: https://safe-text.us/api/contacts?q=John+Smith  
+x-safetext-token: 1234abcdefg1234abcdefg
 
 Custom header fields:  
 * **x-safetext-token**: Current auth token
@@ -34,13 +31,13 @@ The REST server will return a JSON response using the [JSend Protocol](http://la
      [
         {  
           "key":"92",
-          "name":"John Doe",
+          "name":"John Smith",
           "email":"john@somesite.com",
           "phone":"111-222-3344"
         },
         {  
           "key":"45",
-          "name":"John Doe",
+          "name":"John smith",
           "email":"john@test.com",
           "phone":"333-112-1234"
         },
