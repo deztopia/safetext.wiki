@@ -26,7 +26,8 @@ Optional query fields:
 The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request and matching contacts alphabetized by first, then last name. Example:  
 ```json
 {
-   "status":"success",  
+   "status":"success",
+   "token":"1234abcdefg1234abcdefg",
    "data":  
      [
         {  
