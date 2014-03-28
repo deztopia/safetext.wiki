@@ -20,7 +20,8 @@ Custom header fields:
 The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request and the user's settings. Example:  
 ```json
 {
-   "status":"success",  
+   "status":"success",
+   "token":"1234abcdefg1234abcdefg",
    "data":  
      {  
        "id":"87",
@@ -95,14 +96,16 @@ Data fields (one or more may be submitted to update):
 The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request. Example:  
 ```json
 {
-   "status":"success" 
+   "status":"success",
+   "token":"1234abcdefg1234abcdefg"
 }
 ```
 
 If there was an error, an error message will be returned. Example:  
 ```json
 {
-   "status":"fail",  
+   "status":"fail",
+   "token":"1234abcdefg1234abcdefg",
    "data":  
      {  
        "message":"Username is already taken" 
