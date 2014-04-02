@@ -1,8 +1,8 @@
-Welcome to the SafeText wiki!
+Welcome to the Safe-Text wiki!
 
-### For Mobile App Developers: Interacting with the SafeTouch web service
+### For Mobile App Developers: Interacting with the Safe-Text web service
 ***
-Exchange of messages and contacts between SafeText mobile devices and the web service needs to follow a standard protocol, outlined here. The web service includes a secure REST API which all devices must use to [authenticate](wiki/Authentication) and [synchronize](wiki/Sync-Protocol) with.
+Exchange of messages and contacts between Safe-Text mobile devices and the web service needs to follow a standard protocol, outlined here. The web service includes a secure REST API which all devices must use to [authenticate](wiki/Authentication) and [synchronize](wiki/Sync-Protocol) with.
 
 **Settings**  
 Users register on the Web Client. The mobile app can obtain and change their settings using the [Settings](wiki/Settings) web service.
@@ -15,3 +15,6 @@ Record types supported currently by the sync protocol are listed [here](wiki/Rec
 
 **Contacts Lookup**  
 Web service allowing the mobile app user to [search for users to add as contacts](wiki/Contacts-Lookup).
+
+**Delete User**  
+Web service to completely and irreversibly [remove a user](wiki/Delete-User) from Safe-Text.
