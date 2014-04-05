@@ -6,7 +6,7 @@ This web service will completely delete a device and its sync queue from Safe-Te
 
 ### Delete Device: REST Request
 ***
-A user can be deleted by submitting a DELETE request to the following secure REST URL:  
+A device can be unregistered by submitting a DELETE request to the following secure REST URL:  
 https://safe-text.us/api/devices/. The device's auth token should be sent as a custom header. Example:
 
 DELETE: https://safe-text.us/api/devices/   
