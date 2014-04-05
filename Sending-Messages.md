@@ -59,3 +59,6 @@ If there was an error, an error message will be returned. Example:
 ```
 **The _token_ Field**  
 Note that the server’s response in this example includes the auth token that was set in the header of the request in the token field. This token may change or be cleared! The app needs to check this token and if it has changed, save the updated token for subsequent calls, discarding the previously used token. Furthermore, there may be a circumstance where the token is returned as an empty value. This should clear the device token, effectively logging the user out.
+
+**Messages Received From Unknown Senders**  
+If a message is received by a user but the sender is not yet a contact of the recipient user, then the sender will _automatically_ be added as a contact for the recipient user when the message is sent. This allows the recipient to see who sent them the message as a contact. If the recipient user no longer wishes to receive messages from the sender, the sender's contact can be blocked.
