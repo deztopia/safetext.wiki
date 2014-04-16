@@ -13,11 +13,11 @@ _Example searching by name:_
 GET: https://safe-text.us/api/contacts?q=John+Smith  
 x-safetext-token: 1234abcdefg1234abcdefg
 
-_Example searching user ID:_  
+_Example searching by user ID:_  
 GET: https://safe-text.us/api/contacts?q=12  
 x-safetext-token: 1234abcdefg1234abcdefg
 
-_Example searching username:_  
+_Example searching by username:_  
 GET: https://safe-text.us/api/contacts?q=johnnyrocketz  
 x-safetext-token: 1234abcdefg1234abcdefg
 
