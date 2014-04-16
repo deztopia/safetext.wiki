@@ -17,6 +17,10 @@ _Example searching user ID:_
 GET: https://safe-text.us/api/contacts?q=12  
 x-safetext-token: 1234abcdefg1234abcdefg
 
+_Example searching username:_  
+GET: https://safe-text.us/api/contacts?q=johnnyrocketz  
+x-safetext-token: 1234abcdefg1234abcdefg
+
 Custom header fields:  
 * **x-safetext-token**: Current auth token
 
