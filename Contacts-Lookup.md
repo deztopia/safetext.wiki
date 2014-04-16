@@ -1,4 +1,4 @@
-SafeText users send messages to their contacts. Every contact is another SafeText user. In order to add contacts to their contact list, the users' mobile app must be able to perform a query at the web service to retrieve records that match a search criteria. Currently, the only supported search criteria are _full name_ **OR** _user id_.
+SafeText users send messages to their contacts. Every contact is another SafeText user. In order to add contacts to their contact list, the users' mobile app must be able to perform a query at the web service to retrieve records that match a search criteria. Currently, the only supported search criteria are _full name_ **OR** _user id_ **OR** _username_.
 
 ### Overview
 ***
@@ -21,7 +21,7 @@ Custom header fields:
 * **x-safetext-token**: Current auth token
 
 Query fields:  
-* **q**: keyword(s) to search for as _full name_ **OR** _user ID_
+* **q**: keyword(s) to search for as _full name_ **OR** _user ID_ **OR** _username_
 * **offset**: In the case of long or paginated lists, the index of the first returned result. Default is 0.
 * **limit**: Total number of results to return, beginning at offset. Default is all matches
 
