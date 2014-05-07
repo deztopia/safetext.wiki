@@ -41,13 +41,11 @@ The REST server will return a JSON response using the [JSend Protocol](http://la
         {  
           "key":"92",
           "name":"John Smith",
-          "email":"john@somesite.com",
           "phone":"111-222-3344"
         },
         {  
           "key":"45",
           "name":"John smith",
-          "email":"john@test.com",
           "phone":"333-112-1234"
         },
      ]
