@@ -31,7 +31,7 @@ x-safetext-password: testpass
 { 
    "device_signature":"8B2500B8-7FA8-F53E-8UCF-C8KAE74FB48U",
    "device_description":"iPhone 5",
-   "ios_id":"23gh34k123gh3fgh412f3hgf123h4gjf234kghf",
+   "ios_id":"38W940HF390AH3493098AB33987B389",
    "android_id":""
 }
 ```
