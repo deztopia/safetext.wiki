@@ -30,7 +30,9 @@ x-safetext-password: testpass
 ```json
 { 
    "device_signature":"8B2500B8-7FA8-F53E-8UCF-C8KAE74FB48U",
-   "device_description":"iPhone 5"
+   "device_description":"iPhone 5",
+   "ios_id":"23gh34k123gh3fgh412f3hgf123h4gjf234kghf",
+   "android_id":""
 }
 ```
 
@@ -41,6 +43,8 @@ Custom header fields:
 Data fields:  
 * **device_signature**: Unique device signature generated and stored on the device
 * **device_description**: A description of the device (i.e. iPhone 4S or iPad 2). This will be reflected on the web client settings for easy identification in the case of using multiple devices
+* **ios_id**: iOS-generated "device token" to support notifications. Required for an iOS device
+* **android_id**: Android-generated "device token" to support notifications. Required for an Android device
 
 ### Authentication: REST Response
 ***
