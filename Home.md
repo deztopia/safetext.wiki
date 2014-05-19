@@ -19,5 +19,8 @@ Web service allowing the mobile app user to [search for users to add as contacts
 **Delete User**  
 Web service to completely and irreversibly [remove a user](wiki/Delete-User) from Safe-Text.
 
+**Register New User**  
+Web service to [add a new user account](wiki/Register-New-User) to Safe-Text.
+
 **Unregister Device**  
 Web service to [remove a user's device](wiki/Unregister-Device) from their Safe-Text registry.
