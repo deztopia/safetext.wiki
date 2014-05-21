@@ -13,7 +13,7 @@ To display an image using the image key, you may issue a GET request to the Imag
 Image uploads should be submitted as a multipart/form-data POST to the following secure REST URL:  
 https://safe-text.us/api/images/. A Safe-Text token should be sent as a custom header.
 
-POST: https://safe-text.us/api/auth/   
+POST: https://safe-text.us/api/images/   
 x-safetext-token: 1234abcdefg1234abcdefg    
 image=uploaded image file
 
