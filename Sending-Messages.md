@@ -17,7 +17,8 @@ x-safetext-token: 1234abcdefg1234abcdefg
    "content":"I'm here. Where are you?",
    "is_important":"0",
    "is_draft":"0",
-   "lifetime":"24"
+   "lifetime":"24",
+   "image":""
 }
 ```
 
@@ -30,6 +31,7 @@ Data fields:
 * **is_important**: Is this message flagged as important? Supported values: 0,1
 * **is_draft**: Is this a draft? Supported values: 0,1
 * **lifetime**: Number of hours until this message will expire. Default is 24, unless user has specified smaller. Cannot be more than 24.
+* **image**: Safe-Text image key of an attached image (optional). The key is obtained by uploading an image file to the [Images](Images) web service.
 
 
 ### Send Messages: REST Response
