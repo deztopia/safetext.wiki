@@ -2,11 +2,11 @@ Safe-Text can accommodate the sending and receiving of imagery in messages. All 
 
 ### Overview
 ***
-Images are sent to Safe-Text by issuing a POST upload to the Images web service. Images are automatically scrubbed of location information by the server and resized/cropped as newly generated thumbnails. On success, details are passed back in the response including the _image key_ and the URLs of the thumbnails. The image key then can be attached to a message using the Send Message web service by including the image key in the send message request.
+Images are sent to Safe-Text by issuing a POST upload to the Images web service. Images are automatically scrubbed of location information by the server and resized/cropped as newly generated thumbnails. On success, details are passed back in the response including the _image key_ and the URLs of the thumbnails. The image key then can be attached to a message using the [Send Message](Sending-Messages) web service by including the image key in the send message request.
 
 To display an image using the image key, you may issue a GET request to the Images web service, and provide the image key. The web service will return the thumbnail URLs in the response.
 
-> _From the perspective of the user, message send and image upload can be accomplished as separate actions or in a single step. To combine into a single visible step, do the following when a user submits: make the upload call first, retrieve the new image key, then make the send message call with the image key specified in the message details._
+> _From the perspective of the user, message send and image upload can be accomplished as separate actions or in a single step. To combine into a single visible step, do the following when a user submits: make the upload call first, retrieve the new image key, then make the [send message](Sending-Messages) call with the image key specified in the message details._
 
 ### Upload Image: REST Request
 ***
