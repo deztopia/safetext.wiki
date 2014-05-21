@@ -29,6 +29,7 @@ The REST server will return a JSON response using the [JSend Protocol](http://la
 ```json
 {
    "status":"success",  
+   "token":"1234abcdefg1234abcdefg",  
    "data":  
      {  
        "key":"dhw83hwsff8wjanfye739",
@@ -71,6 +72,7 @@ The REST server will return a JSON response using the [JSend Protocol](http://la
 ```json
 {
    "status":"success",  
+   "token":"1234abcdefg1234abcdefg",  
    "data":  
      {  
        "key":"dhw83hwsff8wjanfye739",
