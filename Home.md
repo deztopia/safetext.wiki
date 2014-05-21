@@ -26,4 +26,4 @@ Web service to [add a new user account](wiki/Register-New-User) to Safe-Text.
 Web service to [remove a user's device](wiki/Unregister-Device) from their Safe-Text registry.
 
 **Images**  
-Web service to upload and obtain details on [images](wiki/Images) to Safe-Text.
+Web service to upload and obtain details on [images](wiki/Images) for viewing and attaching to messages.
