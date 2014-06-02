@@ -25,7 +25,7 @@ Data fields:
 
 ### Upload Image: REST Response
 ***
-The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request, the image key, and the newly generated image thumbnail URLs. Example:  
+The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request, the image key, number of minutes until the image is deleted, and the newly generated image thumbnail URLs. Example:  
 ```json
 {
    "status":"success",  
@@ -69,7 +69,7 @@ Data fields:
 
 ### Image Details: REST Response
 ***
-The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request, the image key, and the image thumbnail URLs. Example:  
+The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request, the image key, number of minutes until the image is deleted, and the image thumbnail URLs. Example:  
 ```json
 {
    "status":"success",  
