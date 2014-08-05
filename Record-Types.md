@@ -27,6 +27,7 @@ Describes a message sent from one user to another. Accepted data fields:
 * **sender:** Sender's user ID (contact key)
 * **recipients:** Array of recipient user IDs (contact keys). Currently, only one is supported. i.e.: ["87"]
 * **content:** Text body of the message
+* **image:** Image token of an image attached to this message. Obtained by sending an image file to the [Images](Images) web service.
 * **is_read:** Has this message been read? Accepted values: 0, 1
 * **is_important:** Is this message flagged as important? Accepted values: 0, 1
 * **is_draft:** Is this message a draft? Accepted values: 0, 1. Drafts should be listed in the user's _Drafts_ folder, are not sent to the recipient, and do not expire.
