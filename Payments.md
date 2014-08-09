@@ -77,7 +77,7 @@ x-safetext-token: 1234abcdefg1234abcdefg
 { 
    "subscriptionlevel":"10-r",
    "cc_number":"378282246310005",
-   "cc_cvv2":"1234"
+   "cc_cvv2":"1234",
    "cc_type":"amex",
    "cc_exp_month":"1",
    "cc_exp_year":"2018",
