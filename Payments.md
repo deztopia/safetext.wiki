@@ -111,7 +111,7 @@ Data fields:
 * **cc_type**: Card type. Accepted values are: visa, mastercard, amex, discover
 * **cc_exp_month**: Card expiration month. Accepted values are integers 1 through 12
 * **cc_exp_year**: Card expiration year. Accepted value is full four-digit year, i.e. 2014
-
+* **name**: Full name of the card holder
 
 
 ### Process Payment: REST Response
