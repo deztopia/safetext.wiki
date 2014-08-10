@@ -1,4 +1,4 @@
-Web service endpoint to return the number of unread messages exist for a particular user. This web service is intended for third-party applications that need to poll Safe-Text for new messages.
+Web service endpoint to return the number of unread messages that exist for a particular user. This web service is intended for third-party applications that need to poll Safe-Text for new messages.
 
 ### Overview
 ***
