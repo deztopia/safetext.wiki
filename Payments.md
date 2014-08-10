@@ -10,7 +10,7 @@ Safe-Text uses a subscription-based membership model, which provides subscriptio
 * 1 year recurring, $25/year
 * 2 years, $25
 
-Note that the first time a subscription is created and payment made, credit card payment details are stored on file for that user via PayPal's Card Vault. Therefore, subsequent extension payments do **not** require sending card details, only the payment options.
+Note that the first time a subscription is created and payment made, credit card payment details are stored on file for that user via PayPal's Card Vault. Therefore, subsequent extension payments do **not** require sending card details, only the selected payment option.
 
 The user should be provided a form similar to the Web Client's payment form at https://safe-text.us/settings/subscribe. Note that this form will NOT request card details if a payment card already exists on file for the user.
 
