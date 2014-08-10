@@ -2,7 +2,7 @@ Web service endpoint to return the number of unread messages that exist for a pa
 
 ### Overview
 ***
-To use this web service, a user's authentication credentials (username and security code) must first be passed in a POST request. Upon success, this will return a authentication token. The authentication token can then be used in subsequent GET requests to return the number of unread messages for that user.
+To use this web service, a user's authentication credentials (username and security code) must first be passed in a POST request. Upon success, this will return an authentication token. The authentication token can then be used in subsequent GET requests to return the number of unread messages for that user.
 
 > _Users can find their **security code** on the Settings page of their web client interface_
 
