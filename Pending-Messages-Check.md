@@ -1,0 +1,41 @@
+Web service endpoint to return the number of unread messages exist for a particular user.
+
+### Overview
+***
+To use this web service, a user's authentication credentials (username and password) must first be passed in a POST request. Upon success, this will return a authentication token. The authentication token can then be used in subsequent GET requests to return the number of unread messages for that user.
+
+### Authentication: REST Request
+***
+A token must first be retrieved by sending credentials in a JSON POST request to the following secure endpoint:  
+https://safe-text.us/pendingcheck/. Username and password must be sent as custom headers. Example:
+
+POST: https://safe-text.us/pendingcheck/  
+x-safetext-username: mylogin  
+x-safetext-password: Somme's
+
+Custom header fields:  
+* **x-safetext-username**: The user's SafeText username
+* **x-safetext-password**: The user's SafeText password
+
+### Authentication: REST Response
+***
+The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request and an authentication token in the data's "token" field. Example:  
+```json
+{
+    "status": "success",
+    "data": {
+        "token": "157-ea4c57a3b055b154be8e52caf8d53d9b"
+    }
+}
+```
+
+If there was an error, an error message will be returned. Example:  
+```json
+{
+    "status": "fail",
+    "data": {
+        "message": "No match"
+    }
+}
+```
+
