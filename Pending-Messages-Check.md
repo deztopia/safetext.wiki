@@ -67,7 +67,7 @@ If there was an error, an error message will be returned. Example:
 {
     "status": "fail",
     "data": {
-        "message": "No match"
+        "message": "Invalid SafeText check token"
     }
 }
 ```
