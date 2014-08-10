@@ -27,3 +27,6 @@ Web service to [remove a user's device](wiki/Unregister-Device) from their Safe-
 
 **Images**  
 Web service to upload and obtain details on [images](wiki/Images) for viewing and attaching to messages.
+
+**Sumbscription and Payments**  
+Check if a payment card exists and create/extend membership with the [payments](wiki/Payments) web service.
