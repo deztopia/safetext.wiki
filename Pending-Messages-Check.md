@@ -2,7 +2,9 @@ Web service endpoint to return the number of unread messages that exist for a pa
 
 ### Overview
 ***
-To use this web service, a user's authentication credentials (username and ecurity code) must first be passed in a POST request. Upon success, this will return a authentication token. The authentication token can then be used in subsequent GET requests to return the number of unread messages for that user.
+To use this web service, a user's authentication credentials (username and security code) must first be passed in a POST request. Upon success, this will return a authentication token. The authentication token can then be used in subsequent GET requests to return the number of unread messages for that user.
+
+> _Users can find their **security code** on the Settings page of their web client interface_
 
 ### Authentication: REST Request
 ***
@@ -15,7 +17,7 @@ x-safetext-code: ccf6c897d25e5dcbd1f5c8a5b83ac458
 
 Custom header fields:  
 * **x-safetext-username**: The user's SafeText username
-* **x-safetext-code**: The user's SafeText security code. They obtain this via the **Settings** page of their web client
+* **x-safetext-code**: The user's SafeText security code, obtained from the _Settings page_ of their web client
 
 ### Authentication: REST Response
 ***
