@@ -1,4 +1,4 @@
-Web service endpoint to return the number of unread messages exist for a particular user.
+Web service endpoint to return the number of unread messages exist for a particular user. This web service is intended for third-party applications that need to poll Safe-Text for new messages.
 
 ### Overview
 ***
@@ -39,3 +39,35 @@ If there was an error, an error message will be returned. Example:
 }
 ```
 
+### Pending Messages Check: REST Request
+***
+Once a token has been received, it can be stored and used for all subsequent calls to the web service, as long as the user does not change their Safe-Text username or password. Send the token as a custom header in a POST request to:  
+https://safe-text.us/pendingcheck/. Example:
+
+GET: https://safe-text.us/pendingcheck/  
+x-safetext-checktoken: 157-ea4c57a3b055b154be8e52caf8d53d9b
+
+Custom header fields:  
+* **x-safetext-checktoken**: Token obtained in the authentication step
+
+### Pending Messages Check: REST Response
+***
+The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request and number of unread messages in the data's "count" field. Example:  
+```json
+{
+    "status": "success",
+    "data": {
+        "count": "2"
+    }
+}
+```
+
+If there was an error, an error message will be returned. Example:  
+```json
+{
+    "status": "fail",
+    "data": {
+        "message": "No match"
+    }
+}
+```
