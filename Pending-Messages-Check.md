@@ -41,7 +41,7 @@ If there was an error, an error message will be returned. Example:
 
 ### Pending Messages Check: REST Request
 ***
-Once a token has been received, it can be stored and used for all subsequent calls to the web service, as long as the user does not change their Safe-Text username or password. Send the token as a custom header in a POST request to:  
+Once a token has been received, it can be stored and used for all subsequent calls to the web service, as long as the user does not change their Safe-Text username or password. Send the token as a custom header in a GET request to:  
 https://safe-text.us/pendingcheck/. Example:
 
 GET: https://safe-text.us/pendingcheck/  
