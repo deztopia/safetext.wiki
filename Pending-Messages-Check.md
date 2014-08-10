@@ -8,7 +8,7 @@ To use this web service, a user's authentication credentials (username and secur
 
 ### Authentication: REST Request
 ***
-A token must first be retrieved by sending credentials in a JSON POST request to the following secure endpoint:  
+A token must first be retrieved by sending credentials in a POST request to the following secure endpoint:  
 https://safe-text.us/pendingcheck/. Username and security code must be sent as custom headers. Example:
 
 POST: https://safe-text.us/pendingcheck/  
