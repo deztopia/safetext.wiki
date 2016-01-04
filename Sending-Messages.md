@@ -26,6 +26,7 @@ Custom header fields:
 * **x-safetext-token**: Current auth token
 
 Data fields:  
+* **timestamp**: Current time in Millie Seconds .
 * **recipients**: Array of user IDs (contact Keys) of recipient contacts. Currently, only one recipient is supported.
 * **content**: Message text
 * **is_important**: Is this message flagged as important? Supported values: 0,1
