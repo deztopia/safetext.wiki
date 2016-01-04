@@ -13,6 +13,7 @@ POST: https://safe-text.us/api/messages/
 x-safetext-token: 1234abcdefg1234abcdefg  
 ```json
 { 
+   "timestamp":"1451909040860",
    "recipients":["27"],
    "content":"I'm here. Where are you?",
    "is_important":"0",
