@@ -1,8 +1,8 @@
-New messages are sent from a device using the **ScreenCapture** web service, documented here. Messages are received and updated using the [Sync](Sync-Protocol) web service.
+New Screen Shot messages are sent from a device using the **ScreenCapture** web service, documented here. Messages are received and updated using the [Sync](Sync-Protocol) web service.
 
 ### Overview
 ***
-Scrrenshot Messages are sent from one user to another using the **ScreenCapture** web service. They will be received by the recipient during the recipient user's next device [sync](Sync-Protocol).
+Scrren shot Messages are sent from one user to another using the **ScreenCapture** web service. They will be received by the recipient during the recipient user's next device [sync](Sync-Protocol).
 
 ### ScreenCapture: REST Request
 ***
