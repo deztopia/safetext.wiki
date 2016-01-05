@@ -1,0 +1,1 @@
+Notify oppponent when user capture screenshot of chat
