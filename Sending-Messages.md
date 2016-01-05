@@ -41,6 +41,7 @@ Data fields:
 The REST server will return a JSON response using the [JSend Protocol](http://labs.omniti.com/labs/jsend), containing the status of the request and the newly generated message UID in the "key" field. Example:  
 ```json
 {
+   "timestamp":"454648746649",
    "status":"success",
    "token":"1234abcdefg1234abcdefg",  
    "data":  
