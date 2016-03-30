@@ -162,6 +162,8 @@ It has confirmed that the second record (key 18) has been _deleted_ as we reques
 Next, the server has provided a _new contact record_ with a key of 25. This contact was added using the web client or another device. The mobile app should add this as a new contact record to the user’s account on the mobile device.  
 Lastly, the server has provided a _new message record_ whose recipient is the current user. The device should add this message to the user's inbox. When the message is read, it should be sync'd to the server with **is_read**=1 and **is_updated**=1.
 
+** is_pull key is basically placed to notify server that user has successfully synced or read the current message and you can now delete the entry from server. Whenever server found entry with is_pull=1 oon sync queue table it deletes that entry.
+
 > _For more message handling recommendations, see [Message Handling](Message-Handling)._
 
 **Handling the Response**  
