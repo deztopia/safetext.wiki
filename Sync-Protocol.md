@@ -150,6 +150,7 @@ When the REST server receives a sync request, it processes the request and retur
               "expire_date":"2013-06-13 12:00:00",
               "is_updated":"0",  
               "is_deleted":"0"  
+              "is_pull":1
            }  
          } 
       ]
