@@ -154,6 +154,9 @@ When the REST server receives a sync request, it processes the request and retur
            }  
          } 
       ]
+    "ios_version": "1.0.81",
+    "android_version": "1045",
+    "update_app": 1
 }  
 ```
 
