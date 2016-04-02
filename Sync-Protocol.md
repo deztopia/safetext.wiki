@@ -167,9 +167,9 @@ Lastly, the server has provided a _new message record_ whose recipient is the cu
 
 **is_pull** key is basically placed to notify server that user has successfully synced or read the current message and you can now delete the entry from server. Whenever server found entry with **is_pull=1** on sync queue table it deletes that entry.
 
- "ios_version": "1.0.81"   Defines the current version of ios app
- "android_version": "1045"  Defines the current version of android app
- "update_app": "1" We have two values , 1 is for normal update i.e user can update app from app store or user can download app later , 2 is for Forcefully update user cannot use app until app is updated from app store
+** "ios_version": "1.0.81"**   Defines the current version of ios app.
+**"android_version": "1045" ** Defines the current version of android app.
+** "update_app": "1"** We have two values , **1** is for normal update i.e user can update app from app store or user can download app later ,** 2** is for Forcefully update that means user cannot use app until app is updated from app store.
 
 
 > _For more message handling recommendations, see [Message Handling](Message-Handling)._
